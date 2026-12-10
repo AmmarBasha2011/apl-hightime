@@ -3,7 +3,7 @@
  "package": "hightime",
  "version": "1.0.0",
  "title": "مكتبة hightime للغة APL",
- "description": "مكتبة hightime للغة APL. كلمات عربية للغة APL تلف حزمة hightime.",
+ "description": "تواريخ وأوقات بدقّة أعلى بأسماء عربية: تحويل المناطق الزمنية وتعديل القيم.",
  "entry": "hightime_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
